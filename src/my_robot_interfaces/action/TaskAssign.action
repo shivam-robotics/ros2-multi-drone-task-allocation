@@ -1,0 +1,8 @@
+#GOAL Defination
+my_robot_interfaces/Task task_goal_payload
+---
+#RESULT Defination
+my_robot_interfaces/Taskstatus task_result_payload
+---
+#Feedback Defination
+my_robot_interfaces/TaskProgress task_feedback_payload

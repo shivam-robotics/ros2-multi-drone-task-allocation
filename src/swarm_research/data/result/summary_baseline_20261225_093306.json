@@ -1,0 +1,10 @@
+{
+  "tasks_assigned": 3,
+  "tasks_completed": 3,
+  "tasks_failed": 0,
+  "tasks_preempted": 0,
+  "tasks_rejected": 0,
+  "run_id": "baseline_20261225_093306",
+  "telemetry_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/telemetry_baseline_20261225_093306.csv",
+  "events_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/events_baseline_20261225_093306.csv"
+}

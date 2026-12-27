@@ -1,0 +1,10 @@
+{
+  "tasks_assigned": 3,
+  "tasks_completed": 3,
+  "tasks_failed": 0,
+  "tasks_preempted": 0,
+  "tasks_rejected": 0,
+  "run_id": "low_battery_20261225_132805",
+  "telemetry_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/telemetry_low_battery_20261225_132805.csv",
+  "events_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/events_low_battery_20261225_132805.csv"
+}

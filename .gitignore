@@ -1,0 +1,15 @@
+/build/
+/install/
+/log/
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+*.bak
+*.tmp_strip
+*.tgz
+archive_*/
+telemetry_*.csv
+.DS_Store
+TODO.md

@@ -1,0 +1,10 @@
+{
+  "tasks_assigned": 4,
+  "tasks_completed": 3,
+  "tasks_failed": 1,
+  "tasks_preempted": 0,
+  "tasks_rejected": 0,
+  "run_id": "drone_death_midtask_20261225_113353",
+  "telemetry_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/telemetry_drone_death_midtask_20261225_113353.csv",
+  "events_file": "/home/shivam_bot/ros2_work/src/swarm_research/data/log/events_drone_death_midtask_20261225_113353.csv"
+}
